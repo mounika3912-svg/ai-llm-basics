@@ -13,9 +13,9 @@
 
 - **Prompt 2 (Improved):** Explain what an API is in simple words for a beginner using a restaurant waiter analogy and 3 short bullet points.
 - **Output 2:** Think of an API like a **waiter in a restaurant**: you (the user) look at the menu and tell the waiter what you want, the waiter takes your order to the kitchen (the server/system), and brings your food back to your table.
-  - **Connects two apps:** It acts as a messenger between the app you are using and the server holding the data.
-  - **Hides complexity:** You do not need to know how the kitchen cooks the food—just how to place an order.
-  - **Controls access:** Just like a menu only offers specific dishes, an API only shares the exact data or actions allowed.
+- **Connects two apps:** It acts as a messenger between the app you are using and the server holding the data.
+- **Hides complexity:** You do not need to know how the kitchen cooks the food—just how to place an order.
+- **Controls access:** Just like a menu only offers specific dishes, an API only shares the exact data or actions allowed.
 - **What Changed & Why:** Adding a target level ("beginner"), a real-world analogy ("restaurant waiter"), and an output format ("3 short bullet points") made the answer much easier to understand.
 
 ## What I Learned
