@@ -41,8 +41,7 @@ Can you explain the difference between synchronous and asynchronous execution in
 2. Read `README.md` to see the before-and-after prompts, outputs, and explanations.
 
 ## What I Learned
-- Asking the AI to go **one question at a time** turns a static Q&A list into an interactive mock interview.
-- Setting clear rules (role, difficulty flow, feedback format, and no personal data) makes AI responses much more focused and realistic.
+
 
 
 
